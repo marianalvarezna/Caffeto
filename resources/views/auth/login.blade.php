@@ -118,7 +118,7 @@
         </div>
         <img src="{{ asset('img/Logo-caffeto.png') }}" alt="Logo Caffeto" class="logo">
 
-        <h1><i class=""></i> Caffeto</h1>
+        <h1><i class=""></i> Caffeto </h1>
 
         @if ($errors->any())
             <div class="error">
@@ -129,8 +129,8 @@
         <form method="POST" action="{{ route('login') }}">
             @csrf
             <div class="form-group">
-                <label for="codigo">Usuario</label>
-                <input type="text" id="codigo" name="codigo" value="{{ old('codigo') }}" required autofocus>
+                <label for="user">Usuario</label>
+                <input type="text" id="user" name="user" value="{{ old('user') }}" required autofocus>
             </div>
 
             <div class="form-group">
